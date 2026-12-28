@@ -31,8 +31,4 @@ Full-Stack & AI/ML Builder | Campus Ambassador (**Techkriti'27 @ IIT Kanpur**, *
 - **[Recruitment-Outreach-Automation](https://github.com/akshatpandey1609/Recruitment-Outreach-Automation)** — Flask-based outreach & recruiter workflow prototype.
 - **[student-result-management-system](https://github.com/akshatpandey1609/student-result-management-system)** — Java student result & marks management app.
 - **[gsoc-2027-learning](https://github.com/akshatpandey1609/gsoc-2027-learning)** — Notes & prep log for GSoC 2027.
-
----
-
-### GitHub Stats
-![Akshat's GitHub stats](https://github-readme-stats.vercel.app/api?username=akshatpandey1609&show_icons=true&theme=dark)
+-----
